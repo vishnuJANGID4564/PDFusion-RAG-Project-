@@ -32,7 +32,7 @@ class DocumentData(BaseModel):
 
 app = FastAPI(
     title="ClarityClaim AI API",
-    description="API for processing insurance policy documents and answering questions using AI.",
+    description="API for processing documents and answering questions using AI.",
     version="1.0.0"
 )
 
